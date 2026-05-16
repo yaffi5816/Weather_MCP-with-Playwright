@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "weather-israel": {
+      "type": "stdio",
+      "command": "C:\\Weather_MCP\\.venv\\Scripts\\python.exe",
+      "args": ["host.py"]
+    }
+  }
+}
